@@ -1,0 +1,5 @@
+variable,centers,widths,shape
+tmin,5;10;15,2;4,gaussian
+precip,50;100;150,25;50,linear
+northness,0;0.5;1,0.25;0.5,gaussian
+twi,5;10;15,2;4,sigmoid

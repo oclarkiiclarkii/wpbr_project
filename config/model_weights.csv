@@ -1,0 +1,4 @@
+scheme,tmin,precip,northness,twi
+equal,0.25,0.25,0.25,0.25
+climate_heavy,0.35,0.35,0.15,0.15
+terrain_heavy,0.15,0.15,0.35,0.35
